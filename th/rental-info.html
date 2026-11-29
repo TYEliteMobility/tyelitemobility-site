@@ -10,80 +10,56 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Thai:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://www.tyelitemobility.com/rental-info.html" hreflang="en" rel="alternate"/>
-<link href="https://www.tyelitemobility.com/th/rental-info.html" hreflang="th" rel="alternate"/>
-<link href="https://www.tyelitemobility.com/th/rental-info.html" rel="canonical"/>
+<link href="https://www.tyelitemobility.com/rental-info" hreflang="en" rel="alternate"/>
+<link href="https://www.tyelitemobility.com/th/rental-info" hreflang="th" rel="alternate"/>
+<link href="https://www.tyelitemobility.com/th/rental-info" rel="canonical"/>
 <style>
 :root{--gold:#F4D98C;--ink:#F4EEE2;--muted:#c9c1b2;--line:rgba(229,189,97,.48)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:#08090a}body{margin:0;color:var(--ink);font:16px/1.55 'Plus Jakarta Sans','IBM Plex Sans Thai',sans-serif;background-color:#08090a;background-image:linear-gradient(rgba(0,0,0,.36),rgba(0,0,0,.472)),url('../marbre-pc.jpg');background-position:center top;background-size:100% auto;background-repeat:repeat-y}a{color:inherit}img{max-width:100%}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
-.intro{text-align:center;padding:32px 0 20px;position:relative;isolation:isolate;background:radial-gradient(ellipse 75% 21% at 50% 7%,rgba(0,0,0,.75),rgba(0,0,0,.30) 70%,transparent 100%)}.intro h1{font:400 clamp(23px,3.35vw,38px)/1.2 'Marcellus',Georgia,serif;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 10px}.intro .tagline{color:#fffaf0;font-size:clamp(15px,1.8vw,21px);font-weight:700;line-height:1.45;letter-spacing:.025em;margin:0}.intro .sub{color:#fff;-webkit-text-fill-color:#fff;text-shadow:0 2px 4px #000,0 0 10px #000;font-weight:650;margin:8px 0 18px}
-.detail-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin:24px auto 36px}.detail-photo{display:block;width:100%;max-height:500px;object-fit:contain;background:transparent;border:1px solid rgba(245,202,110,.7);border-radius:12px;cursor:zoom-in}.gallery-note{text-align:center;max-width:700px;margin:12px auto 18px;color:#eee}.detail-panel{background:rgba(12,12,15,.95);border:1px solid rgba(245,202,110,.7);border-radius:12px;padding:20px}.detail-panel h2{font-size:24px;font-weight:600;line-height:1.4;letter-spacing:0;margin:0 0 12px}.detail-panel p{margin:12px 0}.detail-panel .rates{margin:18px 0}.rates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.rate{background:linear-gradient(150deg,rgba(30,30,33,.96),rgba(11,12,14,.97));border:1px solid #dcb666;border-radius:7px;padding:8px 4px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,245,199,.24)}.rate span{display:block;font-size:12px;font-weight:600;color:#e2d2b3}.rate strong{display:block;font-size:19px;font-weight:800;line-height:1.06;font-variant-numeric:tabular-nums}.rate em{display:block;font-style:normal;font-size:11px;font-weight:600;color:#bcb3a5;line-height:1.05}.rate .perday{display:block;margin-top:7px;font-size:11px;font-weight:600;color:#fff;-webkit-text-fill-color:#fff;text-shadow:0 1px 2px #000}.detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:10px 16px;border-radius:7px;background:linear-gradient(145deg,#28282b,#0c0d0f);border:1px solid rgba(231,192,104,.55);color:#f5e9d2;text-decoration:none;font-weight:700;font-size:13px;min-height:43px}.btn.gold{background:linear-gradient(125deg,#966015 0%,#e8b950 22%,#fff1ae 47%,#f1c66b 68%,#a87323 100%);border:1px solid #ffe3a0;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 12px rgba(255,205,95,.28);color:#201506}.btn:hover{filter:brightness(1.14);transform:translateY(-1px)}
-.v13-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.v13-panel{background:linear-gradient(150deg,rgba(30,30,33,.96),rgba(11,12,14,.97));border:1px solid rgba(229,189,97,.48);border-radius:13px;padding:clamp(16px,3vw,27px);margin:13px 0;color:#e7dcc8}.v13-panel h3{font-size:1.17em;font-weight:600;letter-spacing:0;line-height:1.4;margin:0 0 12px}.v13-panel p,.v13-panel li{color:#e0d5c3}.v13-panel li{margin:5px 0}.v13-list{padding-left:20px}.v13-panel a{color:#f3d28b}.image-lightbox{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:50px 16px 20px}.image-lightbox:target{display:flex}.image-lightbox img{max-width:95vw;max-height:85vh;object-fit:contain}.image-lightbox .close{position:absolute;top:12px;right:22px;font-size:36px;color:#fff;text-decoration:none}
-/* Or champagne harmonisé avec le modèle de référence */
-.intro h1,.detail-panel h2,.v13-three .v13-panel h3,.detail-panel .rate strong,.legal p:last-child,.legal a[href^="tel:"]{color:#F4D98C!important;background-image:linear-gradient(180deg,#FFF4D1 0%,#F6DE9D 45%,#E9BF63 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;text-shadow:0 0 3px rgba(255,237,180,.28),0 0 9px rgba(245,197,99,.16)!important;filter:drop-shadow(0 0 3px rgba(255,223,148,.30))!important}
-@media(max-width:800px){.detail-layout{grid-template-columns:1fr}}@media(max-width:760px){.v13-three{grid-template-columns:1fr 1fr}}@media(max-width:700px){body{background-image:linear-gradient(rgba(0,0,0,.36),rgba(0,0,0,.472)),url('../marbre-mobile.jpg')}}@media(max-width:520px){.wrap{width:calc(100% - 24px)}.intro{padding-top:23px}.intro h1{font-size:clamp(20px,5.3vw,27px);letter-spacing:-.035em;line-height:1.25}.intro .tagline{font-size:clamp(14px,3.7vw,18px);letter-spacing:0}.detail-panel{padding:12px}.rate span{font-size:11px}.rate strong{font-size:17px}.rate em,.rate .perday{font-size:10px}.btn{font-size:12px;padding:9px 10px}.v13-three{grid-template-columns:1fr}}
-
-/* Liens des trois panneaux : même couleur que leur texte */
-.v13-three .v13-panel a{color:#e0d5c3!important;-webkit-text-fill-color:#e0d5c3!important;background-image:none!important;text-shadow:none!important;filter:none!important}
-
-/* Grille des tarifs — même entête, pied et or champagne que les fiches validées. */
-.prices-intro{text-align:center;padding:28px 0 8px}
-.prices-title{font:700 clamp(24px,4vw,40px)/1.3 Cinzel,Georgia,serif;margin:0 0 12px}
-.prices-lead{color:#e0d5c3;max-width:780px;margin:0 auto 22px;line-height:1.75}
-.prices-title,.price-bike .rate strong,.price-bike .bike-details,.v13-three .v13-panel h3{color:#F4D98C!important;background-image:linear-gradient(180deg,#FFF4D1 0%,#F6DE9D 45%,#E9BF63 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;filter:drop-shadow(0 0 3px rgba(255,223,148,.30))!important}
-.prices-fleet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:16px auto 28px}
-.price-bike{min-width:0;display:flex;flex-direction:column;background:linear-gradient(150deg,rgba(30,30,33,.96),rgba(11,12,14,.97));border:1px solid rgba(229,189,97,.48);border-radius:13px;overflow:hidden}
-.price-bike .bike-image{display:block;width:100%;height:190px;object-fit:contain;padding:13px;background:transparent!important}
-.price-bike .bike-body{display:flex;flex:1;flex-direction:column;padding:16px}
-.price-bike .bike-model{font-size:clamp(15px,1.6vw,19px);line-height:1.4;margin:0 0 5px;color:#e0d5c3!important;font-family:'DM Sans',Arial,sans-serif}
-.price-bike .features{color:#e0d5c3!important;font-size:12px!important;min-height:35px;margin:3px 0 10px}
-.price-bike .rates{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.price-bike .rate{background:linear-gradient(145deg,#34302a,#211f1c);border:1px solid rgba(230,189,97,.42);border-radius:7px;text-align:center;padding:11px 5px;min-width:0}
-.price-bike .rate span,.price-bike .rate em,.price-bike .rate .perday{display:block;color:#e0d5c3!important;-webkit-text-fill-color:#e0d5c3!important;background:none!important;filter:none!important;text-shadow:none!important;font-size:11px;line-height:1.45}
-.price-bike .rate strong{display:block;font-size:clamp(19px,2.3vw,26px);font-weight:800;line-height:1.25;margin:3px 0}
-.price-bike .rate .perday{margin-top:5px;font-size:10px}
-.price-bike .deposit{color:#e0d5c3!important;font-size:12px;margin:13px 0 16px;line-height:1.55}
-.price-bike .bike-details{display:block;margin-top:auto;text-align:center;border:1px solid rgba(240,202,111,.7);border-radius:7px;padding:11px 7px;text-decoration:none;background:rgba(0,0,0,.35);font-size:12px;font-weight:700}
-.price-bike .bike-details:hover{background:rgba(240,202,111,.14)}
-.prices-back{text-align:center;margin:0 auto 23px}
-.v13-three .v13-panel p,.v13-three .v13-panel li,.v13-three .v13-panel strong,.v13-three .v13-panel a{color:#e0d5c3!important;-webkit-text-fill-color:#e0d5c3!important;background-image:none!important;filter:none!important;text-shadow:none!important}
-@media(max-width:850px){.prices-fleet{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.price-bike .bike-image{height:155px}.price-bike .bike-body{padding:11px}}
-@media(max-width:420px){.price-bike .bike-image{height:120px;padding:5px}.price-bike .bike-body{padding:8px}.price-bike .bike-model{font-size:13px}.price-bike .features{font-size:10px!important;min-height:42px}.price-bike .rate{padding:7px 2px}.price-bike .rate strong{font-size:17px}.price-bike .rate span,.price-bike .rate em,.price-bike .rate .perday{font-size:9px}.price-bike .deposit{font-size:10px}.price-bike .bike-details{font-size:10px;padding:10px 4px}}
-
-/* Gallery page: typography and gold from validated Thai pages. */
-.gallery-page{padding:30px 0 55px}
-.gallery-intro{text-align:center;padding:6px 0 12px}
-.gallery-title,.real-card h2{font-family:'Marcellus','IBM Plex Sans Thai',serif;font-weight:500;background-image:linear-gradient(175deg,#fffdf0 0%,#fff8d4 12%,#f8ce69 27%,#ad731f 38%,#fffef1 47%,#fff5c1 55%,#edb94e 72%,#fff4bf 85%,#b7812c 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 1px #100b06) drop-shadow(0 0 3px rgba(255,230,154,.25))}
-.gallery-title{font-size:clamp(27px,4vw,42px);margin:12px 0 12px;line-height:1.25}
-.gallery-tagline{font-family:'Marcellus','IBM Plex Sans Thai',serif;font-size:clamp(15px,1.8vw,21px);font-weight:500;color:#f5ede0;margin:0 0 9px}
-.gallery-location{font-size:14px;color:#e0d5c3;margin:0}
-.gallery-note{text-align:center;max-width:730px;margin:16px auto 24px;color:#e0d5c3;font-size:14px;line-height:1.65}
-.fleet-real{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:24px auto}
-.real-card{min-width:0;border:1px solid rgba(245,202,110,.7);border-radius:12px;overflow:hidden;background:rgba(13,13,15,.94);padding:12px;text-align:center;backdrop-filter:blur(7px)}
-.real-card img{display:block;width:100%;height:190px;object-fit:cover;border-radius:8px;cursor:zoom-in}
-.real-card h2{font-size:clamp(14px,1.5vw,17px);line-height:1.45;margin:13px 0 5px}
-.gallery-back{text-align:center;margin:26px auto 12px}
-.gallery-back .btn.gold{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:10px 16px;border-radius:7px;text-decoration:none;font-size:13px;font-weight:700;background:linear-gradient(125deg,#966015 0%,#e8b950 22%,#fff1ae 47%,#f1c66b 68%,#a87323 100%);border:1px solid #ffe3a0;color:#201506}
-.image-lightbox{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:50px 16px 20px}
-.image-lightbox:target{display:flex}
-.image-lightbox img{max-width:95vw;max-height:85vh;object-fit:contain}
-.image-lightbox .close{position:absolute;top:12px;right:22px;font-size:36px;color:#fff;text-decoration:none}
-@media(max-width:800px){.fleet-real{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.gallery-page{padding-top:20px}.fleet-real{gap:9px}.real-card{padding:7px}.real-card img{height:130px}.real-card h2{font-size:12px}.gallery-note{font-size:13px}}
-
-/* Galerie thaïlandaise : or champagne identique aux fiches individuelles validées. */
-.gallery-title,.real-card h2{
- color:#F4D98C!important;
- background-image:linear-gradient(180deg,#FFF4D1 0%,#F6DE9D 45%,#E9BF63 100%)!important;
- -webkit-background-clip:text!important;background-clip:text!important;
- -webkit-text-fill-color:transparent!important;
- text-shadow:0 0 3px rgba(255,237,180,.28)!important;
- filter:none!important;
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:10px 16px;border-radius:7px;background:linear-gradient(145deg,#28282b,#0c0d0f);border:1px solid rgba(231,192,104,.55);color:#f5e9d2;text-decoration:none;font-weight:700;font-size:13px;min-height:43px}.btn.gold{background:linear-gradient(125deg,#966015 0%,#e8b950 22%,#fff1ae 47%,#f1c66b 68%,#a87323 100%);border:1px solid #ffe3a0;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 12px rgba(255,205,95,.28);color:#201506}.btn:hover{filter:brightness(1.14);transform:translateY(-1px)}
+.v13-panel {
+  background:linear-gradient(150deg,rgba(30,30,33,.96),rgba(11,12,14,.97));
+  border:1px solid rgba(229,189,97,.48);
+  border-radius:13px;
+  padding:clamp(16px,3vw,27px);
+  margin:13px 0;
+  color:#e7dcc8;
 }
-.gallery-tagline,.gallery-note,.gallery-location{
- font-family:'Plus Jakarta Sans','IBM Plex Sans Thai',sans-serif!important;
- color:#e0d5c3!important;-webkit-text-fill-color:#e0d5c3!important;
- background-image:none!important;filter:none!important;
+.v13-panel h3 {
+  font-size:1.17em;
+  font-weight:600;
+  letter-spacing:0;
+  line-height:1.4;
+  margin:0 0 12px;
+}
+
+.v13-panel p,.v13-panel li {
+  color:#e0d5c3;
+}
+
+.v13-panel li {
+  margin:5px 0;
+}
+
+.v13-panel a {
+  color:#f3d28b;
+}
+
+@media(max-width:700px) {
+  body {
+    background-image:linear-gradient(rgba(0,0,0,.36),rgba(0,0,0,.472)),url('../marbre-mobile.jpg');
+  }
+}
+
+@media(max-width:520px) {
+  .wrap {
+    width:calc(100% - 24px);
+  }
+
+  .btn {
+    font-size:12px;
+    padding:9px 10px;
+  }
 }
 
 /* Rental information — same typography and validated champagne gold as Thai scooter pages. */
@@ -110,7 +86,41 @@
 .rental-page .btn{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:10px 16px;margin:3px;border-radius:7px;text-decoration:none;font-size:13px;font-weight:700}
 @media(max-width:760px){.rental-page .v13-transfer{grid-template-columns:1fr}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRental", "name": "T&Y Elite Mobility Co., Ltd.", "url": "https://www.tyelitemobility.com/th/rental-info.html", "telephone": "+66967718495", "image": "https://www.tyelitemobility.com/storefront.JPG", "address": {"@type": "PostalAddress", "streetAddress": "62/3 Thanon Phetchaburi, Khwaeng Thanon Phetchaburi", "addressLocality": "Ratchathewi, Bangkok", "postalCode": "10400", "addressCountry": "TH"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "20:00"}, "hasMap": "https://maps.app.goo.gl/P8gFyGbfRBjKZDBT6", "priceRange": "350–700 THB/day", "makesOffer": [{"@type": "Offer", "name": "Honda PCX 160cc rental for 1 day", "price": 600, "priceCurrency": "THB", "url": "https://www.tyelitemobility.com/th/honda-pcx-160.html", "itemOffered": {"@type": "Product", "name": "Honda PCX 160cc", "image": "https://www.tyelitemobility.com/PCXgreyreel.jpg"}}, {"@type": "Offer", "name": "Honda PCX 160cc rental for 7 days", "price": 3500, "priceCurrency": "THB", "url": "https://www.tyelitemobility.com/th/honda-pcx-160.html", "itemOffered": {"@type": "Product", "name": "Honda PCX 160cc", "image": "https://www.tyelitemobility.com/PCXgreyreel.jpg"}}, {"@type": "Offer", "name": "Honda PCX 160cc rental for 15 days", "price": 4800, "priceCurrency": "THB", "url": "https://www.tyelitemobility.com/th/honda-pcx-160.html", "itemOffered": {"@type": "Product", "name": "Honda PCX 160cc", "image": "https://www.tyelitemobility.com/PCXgreyreel.jpg"}}, {"@type": "Offer", "name": "Honda PCX 160cc rental for 30 days", "price": 6450, "priceCurrency": "THB", "url": "https://www.tyelitemobility.com/th/honda-pcx-160.html", "itemOffered": {"@type": "Product", "name": "Honda PCX 160cc", "image": "https://www.tyelitemobility.com/PCXgreyreel.jpg"}}]}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRental",
+  "name": "T&Y Elite Mobility - Motorbike Rental",
+  "legalName": "T&Y Elite Mobility Co., Ltd.",
+  "description": "ข้อมูลการจอง เอกสารยืนยันตัวตน เงินประกัน อุปกรณ์ บริการส่งรถ และบริการรถรับส่งสนามบินในกรุงเทพฯ โดย T&Y Elite Mobility",
+  "url": "https://www.tyelitemobility.com/",
+  "telephone": "+66967718495",
+  "image": "https://www.tyelitemobility.com/storefront.JPG",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "62/3 Thanon Phetchaburi, Khwaeng Thanon Phetchaburi",
+    "addressLocality": "Ratchathewi, Bangkok",
+    "postalCode": "10400",
+    "addressCountry": "TH"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "10:00",
+    "closes": "20:00"
+  },
+  "hasMap": "https://maps.app.goo.gl/UzGN9PTT4Vc7S91KA",
+  "priceRange": "350–700 THB/day"
+}
+</script>
 <style id="rental-final-adjustments">
 /* Requested refinements — subtle dark veil behind title and subtitle. */
 .rental-page{position:relative;isolation:isolate}
@@ -129,7 +139,7 @@
 }
 </style>
 <meta property="og:image" content="https://www.tyelitemobility.com/storefront.JPG"/>
-<meta property="og:url" content="https://www.tyelitemobility.com/th/rental-info.html"/>
+<meta property="og:url" content="https://www.tyelitemobility.com/th/rental-info"/>
 <meta property="og:locale" content="th_TH"/>
 <meta property="og:title" content="ข้อมูลและเงื่อนไขการเช่า | T&amp;Y Elite Mobility Bangkok"/>
 <meta property="og:description" content="ข้อมูลการจอง เอกสารยืนยันตัวตน เงินประกัน อุปกรณ์ บริการส่งรถ และบริการรถรับส่งสนามบินในกรุงเทพฯ โดย T&amp;Y Elite Mobility"/>
@@ -139,11 +149,11 @@
 <main class="wrap v13-page rental-page">
 <h1 class="v13-title rental-title">ข้อมูลและเงื่อนไขการเช่า</h1><p class="v13-lead">ข้อมูลสำคัญก่อนเช่ามอเตอร์ไซค์กับ T&amp;Y Elite Mobility ในกรุงเทพฯ</p>
 <section class="v13-panel"><h2>การจองและสำรองรถ</h2><p>อายุขั้นต่ำของผู้เช่า: <strong>18 ปี</strong>. กรุณาติดต่อเพื่อตรวจสอบรถว่างก่อนจอง</p><p>ค่าจอง: <strong>200 บาท</strong> (สำหรับการเช่ามากกว่า 15 วัน: <strong>500 บาท</strong>) ค่าจองนี้ไม่สามารถขอคืนได้ และจะนำไปหักออกจากค่าเช่าทั้งหมด</p><p>เงินประกันรถขึ้นอยู่กับรุ่นและแยกจากค่าจอง ตรวจสอบยอดเงินประกันได้ในหน้าราคาของรถแต่ละรุ่น</p></section>
-<section class="v13-panel"><h2><span aria-hidden="true" class="passport-icon"><svg fill="none" height="23" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="23" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="2" width="14" x="5" y="2"></rect><circle cx="12" cy="11" r="4"></circle><path d="M8 11h8M12 7c-2 2-2 6 0 8M12 7c2 2 2 6 0 8M9 18h6"></path></svg></span> เอกสารยืนยันตัวตน</h2><h3 class="nationality"><span class="v14-flag">🇹🇭</span>ลูกค้าชาวไทย</h3><p>กรุณาแสดงบัตรประชาชนไทยฉบับจริงและใบขับขี่ที่ยังไม่หมดอายุ</p><h3 class="nationality"><span class="v14-flag">🌐</span>ลูกค้าต่างชาติ</h3><p><strong>ต้องแสดงหนังสือเดินทางฉบับจริง</strong> ไม่รับเฉพาะสำเนาหรือภาพถ่ายดิจิทัล พนักงานต้องตรวจสอบหนังสือเดินทางฉบับจริงและถ่ายสำเนาจากเล่มจริงเพื่อเก็บเป็นหลักฐานการเช่า</p><p>ข้อกำหนดเกี่ยวกับการขับขี่อธิบายไว้ใน <a href="riding-in-bangkok-guide.html">คู่มือขับขี่ในกรุงเทพฯ</a>.</p></section>
+<section class="v13-panel"><h2><span aria-hidden="true" class="passport-icon"><svg fill="none" height="23" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="23" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="2" width="14" x="5" y="2"></rect><circle cx="12" cy="11" r="4"></circle><path d="M8 11h8M12 7c-2 2-2 6 0 8M12 7c2 2 2 6 0 8M9 18h6"></path></svg></span> เอกสารยืนยันตัวตน</h2><h3 class="nationality"><span class="v14-flag">🇹🇭</span>ลูกค้าชาวไทย</h3><p>กรุณาแสดงบัตรประชาชนไทยฉบับจริงและใบขับขี่ที่ยังไม่หมดอายุ</p><h3 class="nationality"><span class="v14-flag">🌐</span>ลูกค้าต่างชาติ</h3><p><strong>ต้องแสดงหนังสือเดินทางฉบับจริง</strong> ไม่รับเฉพาะสำเนาหรือภาพถ่ายดิจิทัล พนักงานต้องตรวจสอบหนังสือเดินทางฉบับจริงและถ่ายสำเนาจากเล่มจริงเพื่อเก็บเป็นหลักฐานการเช่า</p><p>ข้อกำหนดเกี่ยวกับการขับขี่อธิบายไว้ใน <a href="riding-in-bangkok-guide">คู่มือขับขี่ในกรุงเทพฯ</a>.</p></section>
 <section class="v13-panel"><h2>สิ่งที่ได้รับพร้อมรถเช่า</h2><ul><li>🪖 หมวกกันน็อก 1–2 ใบ ไม่มีค่าใช้จ่ายเพิ่ม</li><li>📱 ที่ยึดโทรศัพท์</li><li>🛡️ ประกันภัยภาคบังคับ พ.ร.บ.</li><li>💬 ติดต่อขอความช่วยเหลือทาง WhatsApp หรือ LINE</li></ul><p>ประกัน พ.ร.บ. คุ้มครองตามวงเงินที่กฎหมายกำหนด และไม่คุ้มครองความเสียหายต่อรถเช่าหรือทรัพย์สินอื่น กรุณาตรวจสอบประกันการเดินทางและประกันรถจักรยานยนต์ก่อนขับขี่</p></section>
 <section class="v13-panel"><h2>บริการส่งรถถึงโรงแรมและที่พัก</h2><table class="v13-table"><tr><td>ส่งหรือรับรถเที่ยวเดียว</td><td class="delivery-price">800 THB</td></tr><tr><td>ส่งและรับรถ</td><td class="delivery-price">1,500 THB</td></tr><tr><td>รับส่งสองเที่ยวเมื่อเช่าเกิน 15 วัน</td><td class="delivery-price">ฟรี</td></tr></table><p>บริการจัดส่งขึ้นอยู่กับพื้นที่ เวลา และการยืนยัน</p></section>
 <section class="v13-panel" id="private-transfers"><h2>บริการรถรับส่งสนามบินและต่างจังหวัด</h2><p>ต้องการรถรับส่งจากโรงแรม สนามบิน หรือไปต่างจังหวัด? เราสามารถช่วยประสานงานกับ <strong>พาร์ตเนอร์คนขับมืออาชีพ</strong> โดยสอบถามราคาและรถว่างได้ตามคำขอ</p><div class="v13-transfer"><img alt="Private airport transfer welcome service" loading="lazy" src="../PrivateDriver.PNG"/><img alt="Book your transfer now — Bangkok airports BKK and DMK, Pattaya, Hua Hin, Ayutthaya, Kanchanaburi and Rayong" loading="lazy" src="../BOOKNOW.1.jpeg"/></div><p><strong>รับส่งสนามบิน:</strong> สุวรรณภูมิ (BKK) และดอนเมือง (DMK) <strong>จุดหมายต่างจังหวัด:</strong> พัทยา หัวหิน อยุธยา กาญจนบุรี และระยอง จุดหมายอื่นสอบถามได้</p><p><a class="btn gold" href="https://wa.me/66967718495?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20private%20transfer." rel="noopener" target="_blank">สอบถามรถรับส่งผ่าน WhatsApp</a></p></section>
-<div class="v13-center"><a class="btn" href="all-rental-prices.html">ดูราคามอเตอร์ไซค์ →</a> <a class="btn" href="index.html">← กลับหน้าแรก</a></div></main>
+<div class="v13-center"><a class="btn" href="all-rental-prices">ดูราคามอเตอร์ไซค์ →</a> <a class="btn" href="/th/">← กลับหน้าแรก</a></div></main>
 
 <!-- T&Y Elite Mobility — Rental Info TH -->
 <style>
@@ -298,7 +308,8 @@ document.addEventListener("DOMContentLoaded", function () {
  
 <!-- T&Y Elite Mobility — Rental Info TH : onglet actif -->
 <style>
-.ty-shared-header .ty-shared-nav-link[href="/th/rental-info.html"] {
+.ty-shared-header .ty-shared-nav-link[href="/th/rental-info.html"],
+.ty-shared-header .ty-shared-nav-link[href="/th/rental-info"] {
   color: #F4D98C !important;
   -webkit-text-fill-color: #F4D98C !important;
   background: rgba(244,217,140,.10) !important;
