@@ -1,0 +1,7 @@
+# T&Y Elite Mobility - Permanent Laundry redirects
+
+/laundry-service https://tyelitelaundry.pages.dev/ 301
+/laundry-service.html https://tyelitelaundry.pages.dev/ 301
+
+/th/laundry-service https://tyelitelaundry.pages.dev/th/ 301
+/th/laundry-service.html https://tyelitelaundry.pages.dev/th/ 301
