@@ -1193,18 +1193,32 @@ body,
 @media (max-width: 700px) {
 
   .services .laundry-partner-panel {
-    padding-top: 45px !important;
+    padding-top: 13px !important;
+    justify-content: flex-start !important;
   }
 
   .services .laundry-partner-panel > .laundry-logo-link {
-    top: 8px;
-    right: 8px;
+    position: static;
+    align-self: flex-end;
+    order: 2;
     width: 32px;
     height: 32px;
+    margin: 0 !important;
   }
 
   .services .laundry-partner-panel h2 {
     padding: 0;
+    order: 1;
+    margin-bottom: 4px !important;
+  }
+
+  .services .laundry-partner-panel p {
+    order: 3;
+    margin-top: 4px !important;
+  }
+
+  .services .laundry-partner-panel > .laundry-service-link {
+    order: 4;
   }
 
   .services .laundry-partner-panel > .laundry-service-link {
